@@ -1,0 +1,294 @@
+Source scan passed. Public theorem declarations: 63
+$ lean --version
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+exit 0
+Strips.lean (LF UTF-8) sha256 81d0cd4485c8a0b51ead69b57a6f147b207252397a5459acd82b1fef82737c0c
+$ lean -DwarningAsError=true -s 65536 -o <build>\Strips.olean Strips.lean
+exit 0
+Graph.lean (LF UTF-8) sha256 d94d02c6d75c9884202f39c1f06cf96cf5c2ca6fef634efa98c73675dd1f1eab
+$ lean -DwarningAsError=true -s 65536 -o <build>\Graph.olean Graph.lean
+exit 0
+Join.lean (LF UTF-8) sha256 c0dbe647b1f6a57072347072791c402c725bdff7715e0da1b9ce278ecff21581
+$ lean -DwarningAsError=true -s 65536 -o <build>\Join.olean Join.lean
+exit 0
+Close.lean (LF UTF-8) sha256 e0177b9c04011a4d966089d01be82a1e49abbf34d1a71f5eb2377aa6e127715d
+$ lean -DwarningAsError=true -s 65536 -o <build>\Close.olean Close.lean
+exit 0
+Coverage.lean (LF UTF-8) sha256 878204d6794c8cf2c84680f9cdb218b61f846205fb64252c9611c7d99f099c72
+$ lean -DwarningAsError=true -s 65536 -o <build>\Coverage.olean Coverage.lean
+exit 0
+Cert.lean (LF UTF-8) sha256 5731d037af7794c74522c42f9a802edcc3058b3b71cbd0ac7bdd17ff919ca8ff
+$ lean -DwarningAsError=true -s 65536 -o <build>\Cert.olean Cert.lean
+exit 0
+Seed.lean (LF UTF-8) sha256 1fd4e3edbd1441cddb97b587b920eaa5e3de6402c286f9575032d761880da523
+$ lean -DwarningAsError=true -s 65536 -o <build>\Seed.olean Seed.lean
+exit 0
+TileA.lean (LF UTF-8) sha256 d18964e7473297938dde0ede5749523a86715dbab6d8b2400a4acea5b671009a
+$ lean -DwarningAsError=true -s 65536 -o <build>\TileA.olean TileA.lean
+exit 0
+TileB.lean (LF UTF-8) sha256 f43363f4d8750928126e390cc1c122e2a65ee2ec24054170260d4726a2a6bc82
+$ lean -DwarningAsError=true -s 65536 -o <build>\TileB.olean TileB.lean
+exit 0
+TileC.lean (LF UTF-8) sha256 dba8cc9308c6b905154958f1238df6d51ee85dec337f2d27fc13d9cd55ee279a
+$ lean -DwarningAsError=true -s 65536 -o <build>\TileC.olean TileC.lean
+exit 0
+TileD.lean (LF UTF-8) sha256 c6d9851711749c21ad9acc015921ebd411b600d326844a516c2da49184828fd6
+$ lean -DwarningAsError=true -s 65536 -o <build>\TileD.olean TileD.lean
+exit 0
+TileE.lean (LF UTF-8) sha256 f1fc4ba3aa3462a36579376da0476620f5fdb38e547fac71bce5a0e4dd2f7403
+$ lean -DwarningAsError=true -s 65536 -o <build>\TileE.olean TileE.lean
+exit 0
+TileF.lean (LF UTF-8) sha256 00affe9a0737aff0dfb50993d0bb96fad1033cc4ac82df3ae068214a9e6cb855
+$ lean -DwarningAsError=true -s 65536 -o <build>\TileF.olean TileF.lean
+exit 0
+TileG.lean (LF UTF-8) sha256 69eafe9dcb4d253833a2fa5384373bcabe7e242602a17f9a12a2531c6d593802
+$ lean -DwarningAsError=true -s 65536 -o <build>\TileG.olean TileG.lean
+exit 0
+TileH.lean (LF UTF-8) sha256 b0662209bfa5a98d66b2282c5eb5a129fe04bbe9834d976bb72c5a635e1e348e
+$ lean -DwarningAsError=true -s 65536 -o <build>\TileH.olean TileH.lean
+exit 0
+TileI.lean (LF UTF-8) sha256 7e89d2286b2bb2c6cceb9e966fc3fb4d05b882ab5bd06ff21ded0277466b62b9
+$ lean -DwarningAsError=true -s 65536 -o <build>\TileI.olean TileI.lean
+exit 0
+TileJ.lean (LF UTF-8) sha256 4b04302d5ea1e1262650f0cc5cd6fa09b5830e8b1d487076d5c705b052e3388b
+$ lean -DwarningAsError=true -s 65536 -o <build>\TileJ.olean TileJ.lean
+exit 0
+TileK.lean (LF UTF-8) sha256 d9df42ac65b91246b45418b9ac5720f09cc4667b22a873c44a133e9f0fd3fdfe
+$ lean -DwarningAsError=true -s 65536 -o <build>\TileK.olean TileK.lean
+exit 0
+TileL.lean (LF UTF-8) sha256 b234d3f02d8af708f346bffe80f2bfe179eb4db96435f5bc083d32cf2ede1f42
+$ lean -DwarningAsError=true -s 65536 -o <build>\TileL.olean TileL.lean
+exit 0
+TileM.lean (LF UTF-8) sha256 715635bc98518ca554480a44569c7feee9cfc3c529bf72b9b932da2dc46b1599
+$ lean -DwarningAsError=true -s 65536 -o <build>\TileM.olean TileM.lean
+exit 0
+TileN.lean (LF UTF-8) sha256 93bb6296aa8b9295fec1a9cd4c1711728861a52a832a7213366f39d204dfbbb2
+$ lean -DwarningAsError=true -s 65536 -o <build>\TileN.olean TileN.lean
+exit 0
+TileO.lean (LF UTF-8) sha256 b289370f9370d9b33ff03c23eaa6c7c90523fde629e50e9495b6a00ca834ea0f
+$ lean -DwarningAsError=true -s 65536 -o <build>\TileO.olean TileO.lean
+exit 0
+TileP.lean (LF UTF-8) sha256 0bb5399d95c001efaf119a5a6913e1a23ea3012243aa3476e4016a17d243271a
+$ lean -DwarningAsError=true -s 65536 -o <build>\TileP.olean TileP.lean
+exit 0
+TileU.lean (LF UTF-8) sha256 9aebfecf769652379e1af65227ee389cf5c90752b00cc96ae92ba09aada0be41
+$ lean -DwarningAsError=true -s 65536 -o <build>\TileU.olean TileU.lean
+exit 0
+TileV.lean (LF UTF-8) sha256 658003ac22dd0ebfb7a7f86509d687800099a60b8672649ebce48cc2081f4487
+$ lean -DwarningAsError=true -s 65536 -o <build>\TileV.olean TileV.lean
+exit 0
+TileX.lean (LF UTF-8) sha256 d1da2d21b5f9d219a345524fae190a0f57f21dee28a07be46467d5b8fc75a934
+$ lean -DwarningAsError=true -s 65536 -o <build>\TileX.olean TileX.lean
+exit 0
+Transition.lean (LF UTF-8) sha256 36f3a2c7370dc1a558038a90912358399656baaec265de0c9b8643439bea0eca
+$ lean -DwarningAsError=true -s 65536 -o <build>\Transition.olean Transition.lean
+exit 0
+Routes.lean (LF UTF-8) sha256 285ee5af69f0fca05d0290700cfb2e93c7c463d00f19381657c7b218dde00d29
+$ lean -DwarningAsError=true -s 65536 -o <build>\Routes.olean Routes.lean
+exit 0
+Results.lean (LF UTF-8) sha256 5164e4720cc46b9ec4240580bb0da96e9a335f22235a62a744cc88ceba50b120
+$ lean -DwarningAsError=true -s 65536 -o <build>\Results.olean Results.lean
+exit 0
+Congruences.lean (LF UTF-8) sha256 ab1131e4f0d3ce1af7f11584f503eadf8298b18aea1cee683dd0ff148cfabdf8
+$ lean -DwarningAsError=true -s 65536 -o <build>\Congruences.olean Congruences.lean
+exit 0
+Main.lean (LF UTF-8) sha256 3554f7fe593f82f630efd8a18f83c71af9fe2db40cbc2ba8751a16e60fdb145d
+$ lean -DwarningAsError=true -s 65536 -o <build>\Main.olean Main.lean
+exit 0
+Audit.lean (LF UTF-8) sha256 63a42f1ab64b01ac818c6411bdbca35095843b39d7d0c4de72ff9fe4d70fe0cb
+$ lean -DwarningAsError=true -s 65536 -o <build>\Audit.olean Audit.lean
+def Pack.D : Nat → Nat → Int → Int → Prop :=
+fun k t i j => i ≠ j ∧ ((j - i).natAbs = k ∨ (j - i).natAbs = t)
+inductive Pack.Walk : Nat → Nat → Int → Int → Nat → Prop
+number of parameters: 2
+constructors:
+Pack.Walk.nil : ∀ {k t : Nat} (i : Int), Pack.Walk k t i i 0
+Pack.Walk.cons : ∀ {k t : Nat} {i j l : Int} {n : Nat}, Pack.D k t i j → Pack.Walk k t j l n → Pack.Walk k t i l (n + 1)
+def Pack.Packs : Nat → Nat → Nat → Prop :=
+fun P k t =>
+  ∃ c, (∀ (i : Int), 1 ≤ c i ∧ c i ≤ P) ∧ ∀ (i j : Int) (n : Nat), i ≠ j → c i = c j → Pack.Walk k t i j n → c i < n
+structure Pack.Strip (P W : Nat) (f : Int → Int → Nat) : Prop
+number of parameters: 3
+fields:
+  Pack.Strip.range : ∀ (x y : Int), 0 ≤ x → x < ↑W → 1 ≤ f x y ∧ f x y ≤ P
+  Pack.Strip.sep : ∀ (x x' y y' : Int),
+      0 ≤ x → x < ↑W → 0 ≤ x' → x' < ↑W → f x y = f x' y' → x ≠ x' ∨ y ≠ y' → f x y < (x - x').natAbs + (y - y').natAbs
+constructor:
+  Pack.Strip.mk {P W : Nat} {f : Int → Int → Nat} (range : ∀ (x y : Int), 0 ≤ x → x < ↑W → 1 ≤ f x y ∧ f x y ≤ P)
+    (sep :
+      ∀ (x x' y y' : Int),
+        0 ≤ x →
+          x < ↑W → 0 ≤ x' → x' < ↑W → f x y = f x' y' → x ≠ x' ∨ y ≠ y' → f x y < (x - x').natAbs + (y - y').natAbs) :
+    Pack.Strip P W f
+structure Pack.Band (P L : Nat) (b : Pack.Ink) (w : Nat) (s : Int) (f : Pack.Ink) : Prop
+number of parameters: 6
+fields:
+  Pack.Band.strip : Pack.Strip P (w + L) f
+  Pack.Band.left : ∀ (x y : Int), 0 ≤ x → x < ↑L → f x y = b x y
+  Pack.Band.right : ∀ (x y : Int), 0 ≤ x → x < ↑L → f (x + ↑w) y = b x (y + s)
+constructor:
+  Pack.Band.mk {P L : Nat} {b : Pack.Ink} {w : Nat} {s : Int} {f : Pack.Ink} (strip : Pack.Strip P (w + L) f)
+    (left : ∀ (x y : Int), 0 ≤ x → x < ↑L → f x y = b x y)
+    (right : ∀ (x y : Int), 0 ≤ x → x < ↑L → f (x + ↑w) y = b x (y + s)) : Pack.Band P L b w s f
+def Pack.Link : Nat → Nat → Pack.Ink → Nat → Int → Prop :=
+fun P L b w s => ∃ f, Pack.Band P L b w s f
+Pack.pixel_period (H : Nat) (cs : List (List Nat)) (x y : Int) : Pack.pixel H cs x (y + ↑H) = Pack.pixel H cs x y
+'Pack.pixel_period' depends on axioms: [propext]
+Pack.descend {P k t : Nat} (h : k.gcd t = 1) (f : Int → Int → Nat) (hr : ∀ (x y : Int), 1 ≤ f x y ∧ f x y ≤ P)
+  (hs : ∀ (x x' y y' : Int), f x y = f x' y' → x ≠ x' ∨ y ≠ y' → f x y < (x - x').natAbs + (y - y').natAbs)
+  (hp : ∀ (x y : Int), f (x + ↑t) y = f x (y + ↑k)) : Pack.Packs P k t
+Pack.scale {P k t d : Nat} (h : Pack.Packs P k t) (hd : 0 < d) : Pack.Packs P (d * k) (d * t)
+'Pack.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.Band.splice_left {P Q L u v : Nat} {b f g : Pack.Ink} {s r : Int} (a : Pack.Band P L b u s f)
+  (d : Pack.Band Q L b v r g) (x y : Int) (hx : x < ↑u + ↑L) : Pack.splice f g u s x y = f x y
+Pack.Band.join {P Q L u v : Nat} {b f g : Pack.Ink} {s r : Int} (a : Pack.Band P L b u s f) (d : Pack.Band Q L b v r g)
+  (hl : P ≤ L) (hq : P ≤ Q) : Pack.Band Q L b (u + v) (s + r) (Pack.splice f g u s)
+Pack.Link.add {P L u v : Nat} {b : Pack.Ink} {s r : Int} (a : Pack.Link P L b u s) (d : Pack.Link P L b v r)
+  (hl : P ≤ L) : Pack.Link P L b (u + v) (s + r)
+Pack.Period.reduce {b : Pack.Ink} {H : Nat} (hb : Pack.Period b H) (x y : Int) : b x (y % ↑H) = b x y
+Pack.Link.shift {P L u : Nat} {b : Pack.Ink} {s r : Int} {H : Nat} (a : Pack.Link P L b u s) (hb : Pack.Period b H)
+  (e : s % ↑H = r % ↑H) : Pack.Link P L b u r
+'Pack.Band.splice_left' depends on axioms: [propext, Quot.sound]
+'Pack.Band.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Link.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Period.reduce' depends on axioms: [propext, Quot.sound]
+'Pack.Link.shift' depends on axioms: [propext, Quot.sound]
+Pack.Band.close {P L w k : Nat} {b f : Pack.Ink} (a : Pack.Band P L b w (↑k) f) (hw : P ≤ w) (hp : 0 < w)
+  (front : ∀ (x y : Int), 0 ≤ x → x < ↑P → f x y ≤ L) (hc : k.gcd w = 1) : Pack.Packs P k w
+Pack.Link.close {P L w k : Nat} {b : Pack.Ink} (a : Pack.Link P L b w ↑k) (hl : P ≤ L) (hw : P ≤ w) (hp : 0 < w)
+  (hc : k.gcd w = 1) : Pack.Packs P k w
+Pack.exceptional {P L w k : Nat} {b : Pack.Ink} {Q v : Nat} (a : Pack.Link P L b w ↑k) (d : Pack.Link Q L b v 0)
+  (hl : P ≤ L) (hq : P ≤ Q) (hw : Q ≤ w) (hp : 0 < w) (hc : k.gcd (w + v) = 1) : Pack.Packs Q k (w + v)
+'Pack.Band.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Link.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.chain {b : Pack.Ink} {P L : Nat} {steps word : List Pack.Step} (hl : P ≤ L)
+  (hs : ∀ (a : Pack.Step), a ∈ steps → Pack.Link P L b a.fst a.snd) (hm : ∀ (a : Pack.Step), a ∈ word → a ∈ steps)
+  (hn : word ≠ []) : Pack.Link P L b (Pack.width word) (Pack.drift word)
+Pack.pump {b : Pack.Ink} {P L D w : Nat} {s : Int} (a : Pack.Link P L b w s) (hl : P ≤ L) (h : Pack.Link P L b D 0)
+  (n : Nat) : Pack.Link P L b (w + n * D) s
+Pack.extend {b : Pack.Ink} {P L D H u w : Nat} {s r : Int} (a : Pack.Link P L b w s) (hl : P ≤ L)
+  (h : Pack.Link P L b D 0) (hb : Pack.Period b H) (hu : w < u + D) (e : w % D = u % D) (er : s % ↑H = r % ↑H) :
+  Pack.Link P L b u r
+Pack.coverage_iff {b : Pack.Ink} {P L D H : Nat} (hl : P ≤ L) (h : Pack.Link P L b D 0) (hb : Pack.Period b H)
+  (hD : 0 < D) (hH : 0 < H) (wanted : Nat → Int → Prop) :
+  (∃ C, ∀ (u : Nat) (r : Int), C ≤ u → wanted (u % D) (r % ↑H) → Pack.Link P L b u r) ↔
+    ∀ (i : Nat), i < D → ∀ (j : Int), 0 ≤ j → j < ↑H → wanted i j → ∃ w s, w % D = i ∧ s % ↑H = j ∧ Pack.Link P L b w s
+'Pack.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.pump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.coverage_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.match_sound {H P w : Nat} {s : Int} {a b : List (List Nat)} (hc : Pack.matchCheck H P w s a b = true) (x y : Int) :
+  0 ≤ x → x < ↑P → Pack.pixel H a x (y + s) = Pack.pixel H b (x + ↑w) y
+Pack.check_sound {P H : Nat} {cs : List (List Nat)} (hc : Pack.check P H cs = true) :
+  Pack.Strip P cs.length (Pack.pixel H cs)
+'Pack.match_sound' depends on axioms: [propext, Quot.sound]
+'Pack.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.cycle : Pack.Period Pack.boundary 24
+Pack.of_checks {P H w : Nat} {s : Int} {cs base : List (List Nat)} (len : cs.length = w + 24)
+  (good : Pack.check P H cs = true) (lo : Pack.matchCheck H 24 0 0 base cs = true)
+  (hi : Pack.matchCheck H 24 w s base cs = true) (hb : Pack.pixel H base = Pack.boundary) :
+  Pack.Link P 24 Pack.boundary w s
+Pack.basic : Pack.Link 19 24 Pack.boundary 24 0
+'Pack.cycle' depends on axioms: [propext]
+'Pack.of_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.basic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.tileA : Pack.Link 19 24 Pack.boundary 77 9
+'Pack.tileA' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.tileB : Pack.Link 19 24 Pack.boundary 53 (-11)
+'Pack.tileB' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.tileC : Pack.Link 19 24 Pack.boundary 59 7
+'Pack.tileC' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.tileD : Pack.Link 19 24 Pack.boundary 61 5
+'Pack.tileD' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.tileE : Pack.Link 19 24 Pack.boundary 65 (-11)
+'Pack.tileE' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.tileF : Pack.Link 19 24 Pack.boundary 65 1
+'Pack.tileF' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.tileG : Pack.Link 19 24 Pack.boundary 73 (-7)
+'Pack.tileG' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.tileH : Pack.Link 19 24 Pack.boundary 73 9
+'Pack.tileH' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.tileI : Pack.Link 18 24 Pack.boundary 107 7
+'Pack.tileI' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.tileJ : Pack.Link 18 24 Pack.boundary 109 5
+'Pack.tileJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.tileK : Pack.Link 18 24 Pack.boundary 113 (-11)
+'Pack.tileK' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.tileL : Pack.Link 18 24 Pack.boundary 113 1
+'Pack.tileL' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.tileM : Pack.Link 18 24 Pack.boundary 117 (-3)
+'Pack.tileM' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.tileN : Pack.Link 18 24 Pack.boundary 121 (-7)
+'Pack.tileN' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.tileO : Pack.Link 18 24 Pack.boundary 121 5
+'Pack.tileO' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.tileP : Pack.Link 18 24 Pack.boundary 121 9
+'Pack.tileP' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.tileU : Pack.Link 18 24 Pack.boundary 77 1
+'Pack.tileU' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.tileV : Pack.Link 18 24 Pack.boundary 77 (-11)
+'Pack.tileV' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.tileX : Pack.Link 21 24 Pack.boundary 49 (-1)
+'Pack.tileX' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.parityBreak : Pack.Link 26 24 Pack.boundary 73 0
+'Pack.parityBreak' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.routes_ok (i : Nat) : i ∈ List.range 24 → ∀ (j : Nat), j ∈ List.range 6 → Pack.Good i j (Pack.route i j)
+Pack.aligned (u : Nat) (r : Int) (hu : 290 ≤ u) (ha : ↑u % 4 = r % 4) : Pack.Link 19 24 Pack.boundary u r
+'Pack.routes_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.Link.mirror {P L u : Nat} {s : Int} {b : Pack.Ink} (a : Pack.Link P L b u s) :
+  Pack.Link P L (fun x y => b x (-y)) u (-s)
+Pack.Link.weaken {P Q L u : Nat} {s : Int} {b : Pack.Ink} (a : Pack.Link P L b u s) (hq : P ≤ Q) : Pack.Link Q L b u s
+Pack.equalParity (u : Nat) (r : Int) (hu : 339 ≤ u) (hp : ↑u % 2 = r % 2) : Pack.Link 21 24 Pack.boundary u r
+Pack.odd_odd {k t : Nat} (hc : k.gcd t = 1) (hk : k % 2 = 1) (ht : t % 2 = 1) (h : 290 ≤ t) : Pack.Packs 19 k t
+Pack.odd_even {k t : Nat} (hc : k.gcd t = 1) (hk : k % 2 = 1) (ht : t % 2 = 0) (h : 363 ≤ t) : Pack.Packs 26 k t
+Pack.opposite {k t : Nat} (hc : k.gcd t = 1) (hp : k % 2 ≠ t % 2) (h : 412 ≤ t) : Pack.Packs 26 k t
+Pack.even_odd {k t : Nat} (hc : k.gcd t = 1) (hk : k % 2 = 0) (ht : t % 2 = 1) (h : 412 ≤ t) : Pack.Packs 26 k t
+Pack.unit_odd (t : Nat) (ht : t % 2 = 1) (h : 291 ≤ t) : Pack.Packs 19 1 t
+Pack.unit_even (t : Nat) (ht : t % 2 = 0) (h : 364 ≤ t) : Pack.Packs 26 1 t
+'Pack.Link.mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Link.weaken' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.equalParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.odd_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.odd_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.even_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.unit_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.unit_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.spacer18 : Pack.Link 18 24 Pack.boundary 24 0
+Pack.twoChoice (n : Nat) (hn : 0 < n) (r : Int) (hr : r % 12 = ↑n % 12) : Pack.Link 18 24 Pack.boundary (n * 77) r
+Pack.slope18 {k t n : Nat} (hc : k.gcd t = 1) (hn : 0 < n) (hw : n * 77 ≤ t) (ht : t % 24 = n * 77 % 24)
+  (hr : k % 12 = n % 12 ∨ -↑k % 12 = ↑n % 12) : Pack.Packs 18 k t
+Pack.small_ok (a : Pack.Step) : a ∈ Pack.small → Pack.Link 18 24 Pack.boundary a.fst a.snd
+Pack.oddRoutes_ok (i : Nat) : i ∈ List.range 12 → ∀ (j : Nat), j ∈ List.range 2 → Pack.Good18 i j (Pack.oddRoute i j)
+Pack.family18 (u : Nat) (r : Int) (hu : 284 ≤ u) (ho : u % 2 = 1) (ha : 5 * ↑u % 12 = r % 12) :
+  Pack.Link 18 24 Pack.boundary u r
+Pack.congruent18 {k t : Nat} (hc : k.gcd t = 1) (ht : t % 2 = 1) (h : 284 ≤ t)
+  (hr : t % 12 = 5 * k % 12 ∨ (t + 5 * k) % 12 = 0) : Pack.Packs 18 k t
+Pack.unit18 (t : Nat) (h : 284 ≤ t) (hr : t % 12 = 5 ∨ t % 12 = 7) : Pack.Packs 18 1 t
+'Pack.spacer18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.twoChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.slope18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.small_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.oddRoutes_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.family18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.congruent18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.unit18' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.allOddRoutes_ok (i : Nat) :
+  i ∈ List.range 12 → ∀ (j : Nat), j ∈ List.range 6 → Pack.Covers18 i j (Pack.allOddRoute i j)
+Pack.aligned18 (u : Nat) (r : Int) (hu : 526 ≤ u) (ho : u % 2 = 1) (ha : ↑u % 4 = r % 4) :
+  Pack.Link 18 24 Pack.boundary u r
+Pack.odd18 {k t : Nat} (hc : k.gcd t = 1) (hk : k % 2 = 1) (ht : t % 2 = 1) (h : 526 ≤ t) : Pack.Packs 18 k t
+Pack.unit_odd18 (t : Nat) (ht : t % 2 = 1) (h : 527 ≤ t) : Pack.Packs 18 1 t
+'Pack.allOddRoutes_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.aligned18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.odd18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.unit_odd18' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+Axiom reports passed: 63 Union: ['Classical.choice', 'Quot.sound', 'propext']
+$ leanchecker --fresh -v Main
+replaying Main with --fresh
+exit 0
+PASS: clean compilation, axiom audit, fresh kernel replay
